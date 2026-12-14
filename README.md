@@ -6,6 +6,14 @@
 
 ![littleRemark 无密钥示例模式](docs/demo.png)
 
+## 在线体验
+
+**[打开 GitHub Pages Demo](https://jhketsu.github.io/little-remark-demo/)**
+
+Pages 版完全在浏览器运行：自编语料 + JavaScript BM25 检索 + 明确标识的预设回复，不调用大模型，不需要密钥，不发送对话到后端。它展示 RAG 数据流和交互；不是自由生成的 AI。真实模型模式仍需本地或另行托管 Python 后端，绝不能把密钥放进静态网页。
+
+源码由 `scripts/build_pages.py` 构建到 `site/`，GitHub Actions 仅上传这个静态目录；不上传 `.env`、SQLite 或后端数据。
+
 ## 30 秒体验：无需 API 密钥
 
 需要 Python 3.10+，示例模式只使用标准库：

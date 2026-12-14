@@ -10,3 +10,5 @@ test-results/
 *.sqlite*
 *.zip
 *.pdf
+
+site/
