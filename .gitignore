@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data/
+test-results/
+.DS_Store
+*.sqlite*
+*.zip
+*.pdf

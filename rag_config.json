@@ -1,0 +1,29 @@
+{
+  "version": "rag-v2",
+  "chunking": {
+    "max_chars": 850,
+    "overlap_chars": 160,
+    "min_chars": 40
+  },
+  "retrieval": {
+    "method": "bm25",
+    "k1": 1.2,
+    "b": 0.75,
+    "candidate_count": 12,
+    "min_coverage": 0.08,
+    "max_per_source": 2
+  },
+  "context": {
+    "primary_count": 3,
+    "auxiliary_count": 2,
+    "book_count": 2,
+    "max_chars": 6200
+  },
+  "source_roles": {
+    "psychology": "psychology",
+    "strategies": "book",
+    "research": "research",
+    "social": "social",
+    "report": "report"
+  }
+}
